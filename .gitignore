@@ -1,0 +1,22 @@
+# File rahasia & kredensial (WAJIB untuk repo Public)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Dependensi & hasil build website
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# File sistem & editor lokal
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
